@@ -240,6 +240,9 @@
   }
   .dict-box:hover .dict-arrow { color: var(--yellow-400); transform: translateX(3px); }
 
+  .dict-box + .dict-box { margin-top: 14px; }
+  .dict-box + .dict-box::before { background: var(--blue-500); }
+
   .empty-note {
     margin-top: 36px;
     padding: 20px 22px;
@@ -293,11 +296,21 @@
     </p>
 
     <a class="dict-box" href="report1.html">
+      <div class="dict-icon" aria-hidden="true">👤</div>
+      <div class="dict-text">
+        <span class="dict-label">特集</span>
+        <span class="dict-name">コミュニケーション学の人物</span>
+        <span class="dict-desc">コミュニケーション学を築いた人物を、名前・没年・解説でまとめたページ。</span>
+      </div>
+      <span class="dict-arrow" aria-hidden="true">›</span>
+    </a>
+
+    <a class="dict-box" href="report2.html">
       <div class="dict-icon" aria-hidden="true">📖</div>
       <div class="dict-text">
         <span class="dict-label">特集</span>
-        <span class="dict-name">コミュニケーション学の用語辞典</span>
-        <span class="dict-desc">サイト内で出てくる用語を、やさしい言葉でまとめた辞典ページ。</span>
+        <span class="dict-name">コミュニケーション学に関する用語</span>
+        <span class="dict-desc">コミュニケーション学に出てくる用語を、用語と解説でまとめたページ。</span>
       </div>
       <span class="dict-arrow" aria-hidden="true">›</span>
     </a>
